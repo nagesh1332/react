@@ -4,6 +4,11 @@ pipeline {
     agent any
 
     stages {
+        stage('npm install'){
+          steps{
+              sh 'yum install npm'
+          }
+        }
         stage('Client CI') {
             steps {
                 dir('client') {
