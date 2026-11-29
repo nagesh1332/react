@@ -1,7 +1,10 @@
 
 
 pipeline {
-    agent any
+    agent {
+        label 'ec2-linux'
+    }
+    
 
     stages {
         stage('npm install'){
